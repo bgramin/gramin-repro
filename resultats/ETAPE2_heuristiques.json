@@ -1,0 +1,47 @@
+{
+  "cs_aarhus": {
+    "jeu": "cs_aarhus",
+    "n": 61,
+    "L": 5,
+    "psi": 86.7,
+    "heur_toutes": 90.49,
+    "AA_seul": 91.26,
+    "CN_seul": 90.84,
+    "JC_seul": 89.44,
+    "RA_seul": 91.35,
+    "PA_seul": 67.56,
+    "AA_multi": 87.03,
+    "combine": 86.91,
+    "correlation_psi_AA": 0.696
+  },
+  "ckm": {
+    "jeu": "ckm",
+    "n": 246,
+    "L": 3,
+    "psi": 94.23,
+    "heur_toutes": 90.23,
+    "AA_seul": 85.84,
+    "CN_seul": 85.85,
+    "JC_seul": 85.52,
+    "RA_seul": 85.75,
+    "PA_seul": 67.42,
+    "AA_multi": 89.49,
+    "combine": 93.34,
+    "correlation_psi_AA": 0.669
+  },
+  "lazega": {
+    "jeu": "lazega",
+    "n": 71,
+    "L": 3,
+    "psi": 82.63,
+    "heur_toutes": 83.37,
+    "AA_seul": 82.32,
+    "CN_seul": 81.8,
+    "JC_seul": 82.12,
+    "RA_seul": 82.83,
+    "PA_seul": 68.89,
+    "AA_multi": 79.26,
+    "combine": 83.66,
+    "correlation_psi_AA": 0.8
+  }
+}
